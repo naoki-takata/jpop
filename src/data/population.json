@@ -1,0 +1,2466 @@
+{
+  "metadata": {
+    "title": "人口推計 2025年（令和7年）11月報",
+    "publisher": "総務省 統計局",
+    "publication_date": "2025-11-20",
+    "notes": [
+      "年齢別表は、2025-11-01（概算値）の総人口（万人）と、2025-06-01（確定値）の総人口・日本人・外国人（千人）を同一表に掲載。",
+      "単位未満四捨五入のため、合計と内訳が一致しない場合がある。"
+    ]
+  },
+  "headline": {
+    "provisional_2025_11_01": {
+      "total_population_ten_thousand": 12319,
+      "total_population_persons": 123190000,
+      "yoy_change_ten_thousand": -59,
+      "yoy_change_persons": -590000,
+      "yoy_change_percent": -0.48
+    },
+    "final_2025_06_01": {
+      "total_population_thousand": 123371,
+      "total_population_persons": 123371000,
+      "yoy_change_persons": -609000,
+      "yoy_change_percent": -0.49,
+      "age_regrouped_thousand": {
+        "under_15": 13597,
+        "age_15_64": 73569,
+        "age_65_plus": 36204,
+        "age_75_plus": 21115
+      },
+      "age_75_plus_yoy_change_persons": 550000,
+      "age_75_plus_yoy_change_percent": 2.67,
+      "japanese_population_thousand": 119636,
+      "japanese_population_persons": 119636000,
+      "japanese_yoy_change_persons": -940000,
+      "japanese_yoy_change_percent": -0.78,
+      "foreign_population_thousand": 3735,
+      "foreign_population_persons": 3735000,
+      "foreign_yoy_change_persons": 331000,
+      "foreign_yoy_change_percent": 9.73
+    }
+  },
+  "population_by_age_5yr_groups": {
+    "units": {
+      "provisional_total": "ten_thousand_persons",
+      "final_total_japanese_foreign": "thousand_persons"
+    },
+    "rows": [
+      {
+        "age_group": "Total",
+        "age_from": null,
+        "age_to": null,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 12319,
+          "male": 5994,
+          "female": 6325
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 123371,
+          "male": 60022,
+          "female": 63349
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 119636,
+          "male": 58111,
+          "female": 61525
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 3735,
+          "male": 1911,
+          "female": 1824
+        }
+      },
+      {
+        "age_group": "0-4",
+        "age_from": 0,
+        "age_to": 4,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 378,
+          "male": 194,
+          "female": 185
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 3839,
+          "male": 1967,
+          "female": 1872
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 3741,
+          "male": 1916,
+          "female": 1824
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 99,
+          "male": 51,
+          "female": 48
+        }
+      },
+      {
+        "age_group": "5-9",
+        "age_from": 5,
+        "age_to": 9,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 453,
+          "male": 232,
+          "female": 221
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 4605,
+          "male": 2357,
+          "female": 2248
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 4512,
+          "male": 2309,
+          "female": 2203
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 94,
+          "male": 48,
+          "female": 45
+        }
+      },
+      {
+        "age_group": "10-14",
+        "age_from": 10,
+        "age_to": 14,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 512,
+          "male": 262,
+          "female": 250
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 5153,
+          "male": 2641,
+          "female": 2512
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 5065,
+          "male": 2595,
+          "female": 2470
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 88,
+          "male": 46,
+          "female": 42
+        }
+      },
+      {
+        "age_group": "15-19",
+        "age_from": 15,
+        "age_to": 19,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 548,
+          "male": 281,
+          "female": 267
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 5474,
+          "male": 2808,
+          "female": 2666
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 5317,
+          "male": 2726,
+          "female": 2591
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 157,
+          "male": 82,
+          "female": 75
+        }
+      },
+      {
+        "age_group": "20-24",
+        "age_from": 20,
+        "age_to": 24,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 622,
+          "male": 321,
+          "female": 301
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 6252,
+          "male": 3229,
+          "female": 3024
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 5631,
+          "male": 2890,
+          "female": 2741
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 621,
+          "male": 338,
+          "female": 283
+        }
+      },
+      {
+        "age_group": "25-29",
+        "age_from": 25,
+        "age_to": 29,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 658,
+          "male": 339,
+          "female": 319
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 6544,
+          "male": 3371,
+          "female": 3173
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 5886,
+          "male": 3002,
+          "female": 2884
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 658,
+          "male": 369,
+          "female": 289
+        }
+      },
+      {
+        "age_group": "30-34",
+        "age_from": 30,
+        "age_to": 34,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 644,
+          "male": 332,
+          "female": 312
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 6417,
+          "male": 3303,
+          "female": 3114
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 5921,
+          "male": 3024,
+          "female": 2898
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 496,
+          "male": 280,
+          "female": 216
+        }
+      },
+      {
+        "age_group": "35-39",
+        "age_from": 35,
+        "age_to": 39,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 671,
+          "male": 343,
+          "female": 328
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 6781,
+          "male": 3466,
+          "female": 3315
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 6419,
+          "male": 3272,
+          "female": 3148
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 362,
+          "male": 195,
+          "female": 167
+        }
+      },
+      {
+        "age_group": "40-44",
+        "age_from": 40,
+        "age_to": 44,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 748,
+          "male": 380,
+          "female": 368
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 7530,
+          "male": 3821,
+          "female": 3709
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 7257,
+          "male": 3689,
+          "female": 3568
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 272,
+          "male": 131,
+          "female": 141
+        }
+      },
+      {
+        "age_group": "45-49",
+        "age_from": 45,
+        "age_to": 49,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 842,
+          "male": 427,
+          "female": 416
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 8537,
+          "male": 4325,
+          "female": 4212
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 8326,
+          "male": 4231,
+          "female": 4095
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 211,
+          "male": 94,
+          "female": 117
+        }
+      },
+      {
+        "age_group": "50-54",
+        "age_from": 50,
+        "age_to": 54,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 979,
+          "male": 495,
+          "female": 485
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 9794,
+          "male": 4947,
+          "female": 4847
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 9613,
+          "male": 4871,
+          "female": 4741
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 181,
+          "male": 76,
+          "female": 105
+        }
+      },
+      {
+        "age_group": "55-59",
+        "age_from": 55,
+        "age_to": 59,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 862,
+          "male": 432,
+          "female": 430
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 8574,
+          "male": 4295,
+          "female": 4279
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 8418,
+          "male": 4234,
+          "female": 4185
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 156,
+          "male": 61,
+          "female": 95
+        }
+      },
+      {
+        "age_group": "60-64",
+        "age_from": 60,
+        "age_to": 64,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 780,
+          "male": 387,
+          "female": 393
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 7666,
+          "male": 3802,
+          "female": 3865
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 7549,
+          "male": 3754,
+          "female": 3795
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 117,
+          "male": 48,
+          "female": 69
+        }
+      },
+      {
+        "age_group": "65-69",
+        "age_from": 65,
+        "age_to": 69,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 717,
+          "male": 349,
+          "female": 368
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 7198,
+          "male": 3506,
+          "female": 3692
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 7119,
+          "male": 3474,
+          "female": 3646
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 78,
+          "male": 32,
+          "female": 46
+        }
+      },
+      {
+        "age_group": "70-74",
+        "age_from": 70,
+        "age_to": 74,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 773,
+          "male": 366,
+          "female": 407
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 7892,
+          "male": 3731,
+          "female": 4160
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 7835,
+          "male": 3707,
+          "female": 4128
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 57,
+          "male": 25,
+          "female": 32
+        }
+      },
+      {
+        "age_group": "75-79",
+        "age_from": 75,
+        "age_to": 79,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 841,
+          "male": 381,
+          "female": 460
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 8205,
+          "male": 3713,
+          "female": 4492
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 8164,
+          "male": 3695,
+          "female": 4469
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 41,
+          "male": 18,
+          "female": 23
+        }
+      },
+      {
+        "age_group": "80-84",
+        "age_from": 80,
+        "age_to": 84,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 596,
+          "male": 247,
+          "female": 349
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 6045,
+          "male": 2509,
+          "female": 3536
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 6019,
+          "male": 2498,
+          "female": 3520
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 26,
+          "male": 10,
+          "female": 16
+        }
+      },
+      {
+        "age_group": "85-89",
+        "age_from": 85,
+        "age_to": 89,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 401,
+          "male": 148,
+          "female": 253
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 3978,
+          "male": 1461,
+          "female": 2517
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 3964,
+          "male": 1457,
+          "female": 2507
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 15,
+          "male": 5,
+          "female": 10
+        }
+      },
+      {
+        "age_group": "90-94",
+        "age_from": 90,
+        "age_to": 94,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 216,
+          "male": 63,
+          "female": 153
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 2133,
+          "male": 620,
+          "female": 1513
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 2128,
+          "male": 618,
+          "female": 1509
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 6,
+          "male": 2,
+          "female": 4
+        }
+      },
+      {
+        "age_group": "95-99",
+        "age_from": 95,
+        "age_to": 99,
+        "age_open": false,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 68,
+          "male": 14,
+          "female": 53
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 664,
+          "male": 139,
+          "female": 525
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 663,
+          "male": 139,
+          "female": 524
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 1,
+          "male": 0,
+          "female": 1
+        }
+      },
+      {
+        "age_group": "100+",
+        "age_from": 100,
+        "age_to": null,
+        "age_open": true,
+        "provisional_2025_11_01_total_ten_thousand": {
+          "both": 9,
+          "male": 1,
+          "female": 8
+        },
+        "final_2025_06_01_total_thousand": {
+          "both": 90,
+          "male": 11,
+          "female": 78
+        },
+        "final_2025_06_01_japanese_thousand": {
+          "both": 90,
+          "male": 11,
+          "female": 78
+        },
+        "final_2025_06_01_foreign_thousand": {
+          "both": 0,
+          "male": 0,
+          "female": 0
+        }
+      }
+    ],
+    "regrouped": {
+      "counts": [
+        {
+          "group": "under_15",
+          "label": "Under 15",
+          "provisional_2025_11_01_total_ten_thousand": {
+            "both": 1344,
+            "male": 688,
+            "female": 656
+          },
+          "final_2025_06_01_total_thousand": {
+            "both": 13597,
+            "male": 6965,
+            "female": 6632
+          },
+          "final_2025_06_01_japanese_thousand": {
+            "both": 13317,
+            "male": 6820,
+            "female": 6497
+          },
+          "final_2025_06_01_foreign_thousand": {
+            "both": 280,
+            "male": 145,
+            "female": 135
+          }
+        },
+        {
+          "group": "age_15_64",
+          "label": "15-64",
+          "provisional_2025_11_01_total_ten_thousand": {
+            "both": 7354,
+            "male": 3737,
+            "female": 3617
+          },
+          "final_2025_06_01_total_thousand": {
+            "both": 73569,
+            "male": 37367,
+            "female": 36203
+          },
+          "final_2025_06_01_japanese_thousand": {
+            "both": 70338,
+            "male": 35693,
+            "female": 34645
+          },
+          "final_2025_06_01_foreign_thousand": {
+            "both": 3231,
+            "male": 1674,
+            "female": 1557
+          }
+        },
+        {
+          "group": "age_65_plus",
+          "label": "65+",
+          "provisional_2025_11_01_total_ten_thousand": {
+            "both": 3621,
+            "male": 1569,
+            "female": 2052
+          },
+          "final_2025_06_01_total_thousand": {
+            "both": 36204,
+            "male": 15691,
+            "female": 20513
+          },
+          "final_2025_06_01_japanese_thousand": {
+            "both": 35980,
+            "male": 15598,
+            "female": 20382
+          },
+          "final_2025_06_01_foreign_thousand": {
+            "both": 224,
+            "male": 93,
+            "female": 131
+          }
+        },
+        {
+          "group": "age_75_plus",
+          "label": "75+",
+          "provisional_2025_11_01_total_ten_thousand": {
+            "both": 2131,
+            "male": 854,
+            "female": 1277
+          },
+          "final_2025_06_01_total_thousand": {
+            "both": 21115,
+            "male": 8454,
+            "female": 12661
+          },
+          "final_2025_06_01_japanese_thousand": {
+            "both": 21026,
+            "male": 8418,
+            "female": 12608
+          },
+          "final_2025_06_01_foreign_thousand": {
+            "both": 89,
+            "male": 36,
+            "female": 53
+          }
+        },
+        {
+          "group": "age_85_plus",
+          "label": "85+",
+          "provisional_2025_11_01_total_ten_thousand": {
+            "both": 694,
+            "male": 226,
+            "female": 468
+          },
+          "final_2025_06_01_total_thousand": {
+            "both": 6865,
+            "male": 2232,
+            "female": 4634
+          },
+          "final_2025_06_01_japanese_thousand": {
+            "both": 6844,
+            "male": 2225,
+            "female": 4619
+          },
+          "final_2025_06_01_foreign_thousand": {
+            "both": 21,
+            "male": 7,
+            "female": 15
+          }
+        }
+      ],
+      "percentage_distribution": [
+        {
+          "group": "under_15",
+          "label": "Under 15",
+          "provisional_2025_11_01_total_percent": {
+            "both": 10.9,
+            "male": 11.5,
+            "female": 10.4
+          },
+          "final_2025_06_01_total_percent": {
+            "both": 11.0,
+            "male": 11.6,
+            "female": 10.5
+          },
+          "final_2025_06_01_japanese_percent": {
+            "both": 11.1,
+            "male": 11.7,
+            "female": 10.6
+          },
+          "final_2025_06_01_foreign_percent": {
+            "both": 7.5,
+            "male": 7.6,
+            "female": 7.4
+          }
+        },
+        {
+          "group": "age_15_64",
+          "label": "15-64",
+          "provisional_2025_11_01_total_percent": {
+            "both": 59.7,
+            "male": 62.3,
+            "female": 57.2
+          },
+          "final_2025_06_01_total_percent": {
+            "both": 59.6,
+            "male": 62.3,
+            "female": 57.1
+          },
+          "final_2025_06_01_japanese_percent": {
+            "both": 58.8,
+            "male": 61.4,
+            "female": 56.3
+          },
+          "final_2025_06_01_foreign_percent": {
+            "both": 86.5,
+            "male": 87.6,
+            "female": 85.4
+          }
+        },
+        {
+          "group": "age_65_plus",
+          "label": "65+",
+          "provisional_2025_11_01_total_percent": {
+            "both": 29.4,
+            "male": 26.2,
+            "female": 32.4
+          },
+          "final_2025_06_01_total_percent": {
+            "both": 29.3,
+            "male": 26.1,
+            "female": 32.4
+          },
+          "final_2025_06_01_japanese_percent": {
+            "both": 30.1,
+            "male": 26.8,
+            "female": 33.1
+          },
+          "final_2025_06_01_foreign_percent": {
+            "both": 6.0,
+            "male": 4.9,
+            "female": 7.2
+          }
+        },
+        {
+          "group": "age_75_plus",
+          "label": "75+",
+          "provisional_2025_11_01_total_percent": {
+            "both": 17.3,
+            "male": 14.2,
+            "female": 20.2
+          },
+          "final_2025_06_01_total_percent": {
+            "both": 17.1,
+            "male": 14.1,
+            "female": 20.0
+          },
+          "final_2025_06_01_japanese_percent": {
+            "both": 17.6,
+            "male": 14.5,
+            "female": 20.5
+          },
+          "final_2025_06_01_foreign_percent": {
+            "both": 2.4,
+            "male": 1.9,
+            "female": 2.9
+          }
+        },
+        {
+          "group": "age_85_plus",
+          "label": "85+",
+          "provisional_2025_11_01_total_percent": {
+            "both": 5.6,
+            "male": 3.8,
+            "female": 7.4
+          },
+          "final_2025_06_01_total_percent": {
+            "both": 5.6,
+            "male": 3.7,
+            "female": 7.3
+          },
+          "final_2025_06_01_japanese_percent": {
+            "both": 5.7,
+            "male": 3.8,
+            "female": 7.5
+          },
+          "final_2025_06_01_foreign_percent": {
+            "both": 0.6,
+            "male": 0.4,
+            "female": 0.8
+          }
+        }
+      ]
+    }
+  },
+  "reference_time_series": {
+    "total_population_final": {
+      "unit": "persons",
+      "rate_unit": "per_mille",
+      "annual": [
+        {
+          "year": 2015,
+          "population": 127094745,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null
+        },
+        {
+          "year": 2016,
+          "population": 127041812,
+          "net_change": -52933,
+          "rate_per_mille": -0.42,
+          "live_births": 1003524,
+          "deaths": 1299888,
+          "natural_change": -296364,
+          "entries": 3361488,
+          "exits": 3227596,
+          "migration_change": 133892
+        },
+        {
+          "year": 2017,
+          "population": 126918546,
+          "net_change": -123266,
+          "rate_per_mille": -0.97,
+          "live_births": 965933,
+          "deaths": 1343081,
+          "natural_change": -377148,
+          "entries": 3615119,
+          "exits": 3464392,
+          "migration_change": 150727
+        },
+        {
+          "year": 2018,
+          "population": 126748506,
+          "net_change": -170040,
+          "rate_per_mille": -1.34,
+          "live_births": 944504,
+          "deaths": 1369667,
+          "natural_change": -425163,
+          "entries": 3848382,
+          "exits": 3686926,
+          "migration_change": 161456
+        },
+        {
+          "year": 2019,
+          "population": 126555078,
+          "net_change": -193428,
+          "rate_per_mille": -1.53,
+          "live_births": 895059,
+          "deaths": 1380485,
+          "natural_change": -485426,
+          "entries": 4181759,
+          "exits": 3972976,
+          "migration_change": 208783
+        },
+        {
+          "year": 2020,
+          "population": 126146099,
+          "net_change": -408979,
+          "rate_per_mille": -3.23,
+          "live_births": 870718,
+          "deaths": 1371566,
+          "natural_change": -500848,
+          "entries": 1997178,
+          "exits": 1955271,
+          "migration_change": 41907
+        },
+        {
+          "year": 2021,
+          "population": 125502290,
+          "net_change": -643809,
+          "rate_per_mille": -5.1,
+          "live_births": 831304,
+          "deaths": 1439925,
+          "natural_change": -608621,
+          "entries": 631946,
+          "exits": 667134,
+          "migration_change": -35188
+        },
+        {
+          "year": 2022,
+          "population": 124946789,
+          "net_change": -555501,
+          "rate_per_mille": -4.43,
+          "live_births": 799486,
+          "deaths": 1530102,
+          "natural_change": -730616,
+          "entries": 1595872,
+          "exits": 1420757,
+          "migration_change": 175115
+        },
+        {
+          "year": 2023,
+          "population": 124351877,
+          "net_change": -594912,
+          "rate_per_mille": -4.76,
+          "live_births": 757939,
+          "deaths": 1594982,
+          "natural_change": -837043,
+          "entries": 3250231,
+          "exits": 3008100,
+          "migration_change": 242131
+        },
+        {
+          "year": 2024,
+          "population": 123801750,
+          "net_change": -550127,
+          "rate_per_mille": -4.42,
+          "live_births": 717291,
+          "deaths": 1607261,
+          "natural_change": -889970,
+          "entries": 4192568,
+          "exits": 3852725,
+          "migration_change": 339843
+        }
+      ],
+      "monthly": [
+        {
+          "year": 2023,
+          "month": 6,
+          "population": 124511410,
+          "net_change": 5240,
+          "rate_per_mille": 0.04,
+          "live_births": 62981,
+          "deaths": 113023,
+          "natural_change": -50042,
+          "entries": 279690,
+          "exits": 224408,
+          "migration_change": 55282
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "population": 124516650,
+          "net_change": -77499,
+          "rate_per_mille": -0.62,
+          "live_births": 65620,
+          "deaths": 120120,
+          "natural_change": -54500,
+          "entries": 314845,
+          "exits": 337844,
+          "migration_change": -22999
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "population": 124439151,
+          "net_change": -91280,
+          "rate_per_mille": -0.73,
+          "live_births": 67135,
+          "deaths": 130439,
+          "natural_change": -63304,
+          "entries": 409484,
+          "exits": 437460,
+          "migration_change": -27976
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "population": 124347871,
+          "net_change": 4006,
+          "rate_per_mille": 0.03,
+          "live_births": 63022,
+          "deaths": 126925,
+          "natural_change": -63903,
+          "entries": 337854,
+          "exits": 269945,
+          "migration_change": 67909
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "population": 124351877,
+          "net_change": -9555,
+          "rate_per_mille": -0.08,
+          "live_births": 63785,
+          "deaths": 133591,
+          "natural_change": -69806,
+          "entries": 299668,
+          "exits": 239417,
+          "migration_change": 60251
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "population": 124342322,
+          "net_change": -43118,
+          "rate_per_mille": -0.35,
+          "live_births": 61471,
+          "deaths": 133481,
+          "natural_change": -72010,
+          "entries": 255718,
+          "exits": 226826,
+          "migration_change": 28892
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "population": 124299204,
+          "net_change": -156076,
+          "rate_per_mille": -1.26,
+          "live_births": 64630,
+          "deaths": 149448,
+          "natural_change": -84818,
+          "entries": 317519,
+          "exits": 388777,
+          "migration_change": -71258
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "population": 124143128,
+          "net_change": -37934,
+          "rate_per_mille": -0.31,
+          "live_births": 56274,
+          "deaths": 152790,
+          "natural_change": -96516,
+          "entries": 397677,
+          "exits": 339095,
+          "migration_change": 58582
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "population": 124105194,
+          "net_change": -102460,
+          "rate_per_mille": -0.83,
+          "live_births": 53540,
+          "deaths": 139290,
+          "natural_change": -85750,
+          "entries": 309943,
+          "exits": 326653,
+          "migration_change": -16710
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "population": 124002734,
+          "net_change": -925,
+          "rate_per_mille": -0.01,
+          "live_births": 54159,
+          "deaths": 143719,
+          "natural_change": -89560,
+          "entries": 392656,
+          "exits": 304021,
+          "migration_change": 88635
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "population": 124001809,
+          "net_change": -60509,
+          "rate_per_mille": -0.49,
+          "live_births": 58291,
+          "deaths": 126878,
+          "natural_change": -68587,
+          "entries": 346621,
+          "exits": 338543,
+          "migration_change": 8078
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "population": 123941300,
+          "net_change": 38144,
+          "rate_per_mille": 0.31,
+          "live_births": 60976,
+          "deaths": 124842,
+          "natural_change": -63866,
+          "entries": 357461,
+          "exits": 255451,
+          "migration_change": 102010
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "population": 123979444,
+          "net_change": -4073,
+          "rate_per_mille": -0.03,
+          "live_births": 56976,
+          "deaths": 117182,
+          "natural_change": -60206,
+          "entries": 319059,
+          "exits": 262926,
+          "migration_change": 56133
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "population": 123975371,
+          "net_change": -87882,
+          "rate_per_mille": -0.71,
+          "live_births": 64283,
+          "deaths": 127085,
+          "natural_change": -62802,
+          "entries": 350001,
+          "exits": 375081,
+          "migration_change": -25080
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "population": 123887489,
+          "net_change": -108698,
+          "rate_per_mille": -0.88,
+          "live_births": 62763,
+          "deaths": 133494,
+          "natural_change": -70731,
+          "entries": 449161,
+          "exits": 487128,
+          "migration_change": -37967
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "population": 123778791,
+          "net_change": 22959,
+          "rate_per_mille": 0.19,
+          "live_births": 60143,
+          "deaths": 125461,
+          "natural_change": -65318,
+          "entries": 397084,
+          "exits": 308807,
+          "migration_change": 88277
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "population": 123801750,
+          "net_change": -17655,
+          "rate_per_mille": -0.14,
+          "live_births": 62421,
+          "deaths": 129229,
+          "natural_change": -66808,
+          "entries": 327857,
+          "exits": 278704,
+          "migration_change": 49153
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "population": 123784095,
+          "net_change": -39817,
+          "rate_per_mille": -0.32,
+          "live_births": 56929,
+          "deaths": 132804,
+          "natural_change": -75875,
+          "entries": 288831,
+          "exits": 252773,
+          "migration_change": 36058
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "population": 123744278,
+          "net_change": -192683,
+          "rate_per_mille": -1.56,
+          "live_births": 62148,
+          "deaths": 161338,
+          "natural_change": -99190,
+          "entries": 352953,
+          "exits": 446446,
+          "migration_change": -93493
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "population": 123551595,
+          "net_change": -110096,
+          "rate_per_mille": -0.89,
+          "live_births": 53648,
+          "deaths": 173222,
+          "natural_change": -119574,
+          "entries": 450923,
+          "exits": 441445,
+          "migration_change": 9478
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "population": 123441499,
+          "net_change": -21444,
+          "rate_per_mille": -0.17,
+          "live_births": 49947,
+          "deaths": 141875,
+          "natural_change": -91928,
+          "entries": 353444,
+          "exits": 282960,
+          "migration_change": 70484
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "population": 123420055,
+          "net_change": -23253,
+          "rate_per_mille": -0.19,
+          "live_births": 52570,
+          "deaths": 144418,
+          "natural_change": -91848,
+          "entries": 436612,
+          "exits": 368017,
+          "migration_change": 68595
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "population": 123396802,
+          "net_change": -54796,
+          "rate_per_mille": -0.44,
+          "live_births": 56501,
+          "deaths": 129156,
+          "natural_change": -72655,
+          "entries": 397801,
+          "exits": 379942,
+          "migration_change": 17859
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "population": 123342006,
+          "net_change": 28935,
+          "rate_per_mille": 0.23,
+          "live_births": 59748,
+          "deaths": 124055,
+          "natural_change": -64307,
+          "entries": 406845,
+          "exits": 313603,
+          "migration_change": 93242
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "population": 123370941,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null
+        }
+      ]
+    },
+    "japanese_population_final": {
+      "unit": "persons",
+      "rate_unit": "per_mille",
+      "annual": [
+        {
+          "year": 2015,
+          "population": 125319299,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null,
+          "net_increase_by_nationality": null
+        },
+        {
+          "year": 2016,
+          "population": 125071221,
+          "net_change": -248078,
+          "rate_per_mille": -1.98,
+          "live_births": 987223,
+          "deaths": 1293295,
+          "natural_change": -306072,
+          "entries": 961652,
+          "exits": 963739,
+          "migration_change": -2087,
+          "net_increase_by_nationality": 8633
+        },
+        {
+          "year": 2017,
+          "population": 124744704,
+          "net_change": -326517,
+          "rate_per_mille": -2.61,
+          "live_births": 949201,
+          "deaths": 1336172,
+          "natural_change": -386971,
+          "entries": 976144,
+          "exits": 971918,
+          "migration_change": 4226,
+          "net_increase_by_nationality": 11085
+        },
+        {
+          "year": 2018,
+          "population": 124349328,
+          "net_change": -395376,
+          "rate_per_mille": -3.17,
+          "live_births": 927608,
+          "deaths": 1362444,
+          "natural_change": -434836,
+          "entries": 976853,
+          "exits": 980290,
+          "migration_change": -3437,
+          "net_increase_by_nationality": 7413
+        },
+        {
+          "year": 2019,
+          "population": 123886404,
+          "net_change": -462924,
+          "rate_per_mille": -3.72,
+          "live_births": 877222,
+          "deaths": 1373199,
+          "natural_change": -495977,
+          "entries": 990656,
+          "exits": 989665,
+          "migration_change": 991,
+          "net_increase_by_nationality": 7408
+        },
+        {
+          "year": 2020,
+          "population": 123398962,
+          "net_change": -487442,
+          "rate_per_mille": -3.93,
+          "live_births": 852195,
+          "deaths": 1363954,
+          "natural_change": -511759,
+          "entries": 545153,
+          "exits": 524278,
+          "migration_change": 20875,
+          "net_increase_by_nationality": 9659
+        },
+        {
+          "year": 2021,
+          "population": 122780487,
+          "net_change": -618475,
+          "rate_per_mille": -5.01,
+          "live_births": 812798,
+          "deaths": 1431874,
+          "natural_change": -619076,
+          "entries": 282585,
+          "exits": 289292,
+          "migration_change": -6707,
+          "net_increase_by_nationality": 7308
+        },
+        {
+          "year": 2022,
+          "population": 122030523,
+          "net_change": -749964,
+          "rate_per_mille": -6.11,
+          "live_births": 782089,
+          "deaths": 1521435,
+          "natural_change": -739346,
+          "entries": 587183,
+          "exits": 602733,
+          "migration_change": -15550,
+          "net_increase_by_nationality": 4932
+        },
+        {
+          "year": 2023,
+          "population": 121193394,
+          "net_change": -837129,
+          "rate_per_mille": -6.86,
+          "live_births": 739140,
+          "deaths": 1586146,
+          "natural_change": -847006,
+          "entries": 913238,
+          "exits": 911312,
+          "migration_change": 1926,
+          "net_increase_by_nationality": 7951
+        },
+        {
+          "year": 2024,
+          "population": 120295592,
+          "net_change": -897802,
+          "rate_per_mille": -7.41,
+          "live_births": 695391,
+          "deaths": 1598390,
+          "natural_change": -902999,
+          "entries": 960697,
+          "exits": 963038,
+          "migration_change": -2341,
+          "net_increase_by_nationality": 7538
+        }
+      ],
+      "monthly": [
+        {
+          "year": 2023,
+          "month": 6,
+          "population": 121447599,
+          "net_change": -6412,
+          "rate_per_mille": -0.05,
+          "live_births": 61377,
+          "deaths": 112378,
+          "natural_change": -51001,
+          "entries": 104975,
+          "exits": 61081,
+          "migration_change": 43894,
+          "net_increase_by_nationality": 695
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "population": 121441187,
+          "net_change": -31241,
+          "rate_per_mille": -0.26,
+          "live_births": 64034,
+          "deaths": 119399,
+          "natural_change": -55365,
+          "entries": 119814,
+          "exits": 96383,
+          "migration_change": 23431,
+          "net_increase_by_nationality": 693
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "population": 121409946,
+          "net_change": -139638,
+          "rate_per_mille": -1.15,
+          "live_births": 65364,
+          "deaths": 129675,
+          "natural_change": -64311,
+          "entries": 76609,
+          "exits": 152739,
+          "migration_change": -76130,
+          "net_increase_by_nationality": 803
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "population": 121270308,
+          "net_change": -76914,
+          "rate_per_mille": -0.63,
+          "live_births": 61284,
+          "deaths": 126175,
+          "natural_change": -64891,
+          "entries": 60545,
+          "exits": 71916,
+          "migration_change": -11371,
+          "net_increase_by_nationality": -652
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "population": 121193394,
+          "net_change": -75741,
+          "rate_per_mille": -0.62,
+          "live_births": 61928,
+          "deaths": 132856,
+          "natural_change": -70928,
+          "entries": 61170,
+          "exits": 66751,
+          "migration_change": -5581,
+          "net_increase_by_nationality": 768
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "population": 121117653,
+          "net_change": -70886,
+          "rate_per_mille": -0.59,
+          "live_births": 59669,
+          "deaths": 132786,
+          "natural_change": -73117,
+          "entries": 56168,
+          "exits": 54645,
+          "migration_change": 1523,
+          "net_increase_by_nationality": 708
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "population": 121046767,
+          "net_change": 4952,
+          "rate_per_mille": 0.04,
+          "live_births": 62747,
+          "deaths": 148611,
+          "natural_change": -85864,
+          "entries": 142695,
+          "exits": 52499,
+          "migration_change": 90196,
+          "net_increase_by_nationality": 620
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "population": 121051719,
+          "net_change": -167122,
+          "rate_per_mille": -1.38,
+          "live_births": 54624,
+          "deaths": 151985,
+          "natural_change": -97361,
+          "entries": 50888,
+          "exits": 121039,
+          "migration_change": -70151,
+          "net_increase_by_nationality": 390
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "population": 120884597,
+          "net_change": -92149,
+          "rate_per_mille": -0.76,
+          "live_births": 51884,
+          "deaths": 138492,
+          "natural_change": -86608,
+          "entries": 61459,
+          "exits": 67801,
+          "migration_change": -6342,
+          "net_increase_by_nationality": 801
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "population": 120792448,
+          "net_change": -70660,
+          "rate_per_mille": -0.58,
+          "live_births": 52467,
+          "deaths": 142924,
+          "natural_change": -90457,
+          "entries": 82910,
+          "exits": 63903,
+          "migration_change": 19007,
+          "net_increase_by_nationality": 790
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "population": 120721788,
+          "net_change": -90016,
+          "rate_per_mille": -0.75,
+          "live_births": 56562,
+          "deaths": 126187,
+          "natural_change": -69625,
+          "entries": 67608,
+          "exits": 88235,
+          "migration_change": -20627,
+          "net_increase_by_nationality": 236
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "population": 120631772,
+          "net_change": -56083,
+          "rate_per_mille": -0.46,
+          "live_births": 59142,
+          "deaths": 124155,
+          "natural_change": -65013,
+          "entries": 70526,
+          "exits": 62307,
+          "migration_change": 8219,
+          "net_increase_by_nationality": 711
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "population": 120575689,
+          "net_change": -18491,
+          "rate_per_mille": -0.15,
+          "live_births": 55312,
+          "deaths": 116478,
+          "natural_change": -61166,
+          "entries": 106631,
+          "exits": 64501,
+          "migration_change": 42130,
+          "net_increase_by_nationality": 545
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "population": 120557198,
+          "net_change": -39226,
+          "rate_per_mille": -0.33,
+          "live_births": 62304,
+          "deaths": 126371,
+          "natural_change": -64067,
+          "entries": 122156,
+          "exits": 98388,
+          "migration_change": 23768,
+          "net_increase_by_nationality": 1073
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "population": 120517972,
+          "net_change": -145790,
+          "rate_per_mille": -1.21,
+          "live_births": 60696,
+          "deaths": 132786,
+          "natural_change": -72090,
+          "entries": 77011,
+          "exits": 151654,
+          "migration_change": -74643,
+          "net_increase_by_nationality": 943
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "population": 120372182,
+          "net_change": -76590,
+          "rate_per_mille": -0.64,
+          "live_births": 58056,
+          "deaths": 124759,
+          "natural_change": -66703,
+          "entries": 61475,
+          "exits": 71315,
+          "migration_change": -9840,
+          "net_increase_by_nationality": -47
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "population": 120295592,
+          "net_change": -68257,
+          "rate_per_mille": -0.57,
+          "live_births": 60211,
+          "deaths": 128487,
+          "natural_change": -68276,
+          "entries": 64352,
+          "exits": 65178,
+          "migration_change": -826,
+          "net_increase_by_nationality": 845
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "population": 120227335,
+          "net_change": -72527,
+          "rate_per_mille": -0.6,
+          "live_births": 54917,
+          "deaths": 132091,
+          "natural_change": -77174,
+          "entries": 59367,
+          "exits": 55524,
+          "migration_change": 3843,
+          "net_increase_by_nationality": 804
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "population": 120154808,
+          "net_change": -5467,
+          "rate_per_mille": -0.05,
+          "live_births": 59864,
+          "deaths": 160448,
+          "natural_change": -100584,
+          "entries": 148408,
+          "exits": 54198,
+          "migration_change": 94210,
+          "net_increase_by_nationality": 907
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "population": 120149341,
+          "net_change": -182412,
+          "rate_per_mille": -1.52,
+          "live_births": 51814,
+          "deaths": 172285,
+          "natural_change": -120471,
+          "entries": 67637,
+          "exits": 130108,
+          "migration_change": -62471,
+          "net_increase_by_nationality": 530
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "population": 119966929,
+          "net_change": -111507,
+          "rate_per_mille": -0.93,
+          "live_births": 48256,
+          "deaths": 141099,
+          "natural_change": -92843,
+          "entries": 46304,
+          "exits": 65577,
+          "migration_change": -19273,
+          "net_increase_by_nationality": 609
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "population": 119855422,
+          "net_change": -74555,
+          "rate_per_mille": -0.62,
+          "live_births": 50767,
+          "deaths": 143588,
+          "natural_change": -92821,
+          "entries": 81894,
+          "exits": 64724,
+          "migration_change": 17170,
+          "net_increase_by_nationality": 1096
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "population": 119780867,
+          "net_change": -88259,
+          "rate_per_mille": -0.74,
+          "live_births": 54685,
+          "deaths": 128359,
+          "natural_change": -73674,
+          "entries": 71007,
+          "exits": 86199,
+          "migration_change": -15192,
+          "net_increase_by_nationality": 607
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "population": 119692608,
+          "net_change": -56733,
+          "rate_per_mille": -0.47,
+          "live_births": 57895,
+          "deaths": 123265,
+          "natural_change": -65370,
+          "entries": 72216,
+          "exits": 64320,
+          "migration_change": 7896,
+          "net_increase_by_nationality": 741
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "population": 119635875,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null,
+          "net_increase_by_nationality": null
+        }
+      ]
+    },
+    "foreign_population_final": {
+      "unit": "persons",
+      "rate_unit": "per_mille",
+      "annual": [
+        {
+          "year": 2015,
+          "population": 1775446,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null,
+          "net_increase_by_nationality": null
+        },
+        {
+          "year": 2016,
+          "population": 1970591,
+          "net_change": 195145,
+          "rate_per_mille": 109.91,
+          "live_births": 16301,
+          "deaths": 6593,
+          "natural_change": 9708,
+          "entries": 2399836,
+          "exits": 2263857,
+          "migration_change": 135979,
+          "net_increase_by_nationality": -8633
+        },
+        {
+          "year": 2017,
+          "population": 2173842,
+          "net_change": 203251,
+          "rate_per_mille": 103.14,
+          "live_births": 16732,
+          "deaths": 6909,
+          "natural_change": 9823,
+          "entries": 2638975,
+          "exits": 2492474,
+          "migration_change": 146501,
+          "net_increase_by_nationality": -11085
+        },
+        {
+          "year": 2018,
+          "population": 2399178,
+          "net_change": 225336,
+          "rate_per_mille": 103.66,
+          "live_births": 16896,
+          "deaths": 7223,
+          "natural_change": 9673,
+          "entries": 2871529,
+          "exits": 2706636,
+          "migration_change": 164893,
+          "net_increase_by_nationality": -7413
+        },
+        {
+          "year": 2019,
+          "population": 2668674,
+          "net_change": 269496,
+          "rate_per_mille": 112.33,
+          "live_births": 17837,
+          "deaths": 7286,
+          "natural_change": 10551,
+          "entries": 3191103,
+          "exits": 2983311,
+          "migration_change": 207792,
+          "net_increase_by_nationality": -7408
+        },
+        {
+          "year": 2020,
+          "population": 2747137,
+          "net_change": 78463,
+          "rate_per_mille": 29.4,
+          "live_births": 18523,
+          "deaths": 7612,
+          "natural_change": 10911,
+          "entries": 1452025,
+          "exits": 1430993,
+          "migration_change": 21032,
+          "net_increase_by_nationality": -9659
+        },
+        {
+          "year": 2021,
+          "population": 2721803,
+          "net_change": -25334,
+          "rate_per_mille": -9.22,
+          "live_births": 18506,
+          "deaths": 8051,
+          "natural_change": 10455,
+          "entries": 349361,
+          "exits": 377842,
+          "migration_change": -28481,
+          "net_increase_by_nationality": -7308
+        },
+        {
+          "year": 2022,
+          "population": 2916266,
+          "net_change": 194463,
+          "rate_per_mille": 71.45,
+          "live_births": 17397,
+          "deaths": 8667,
+          "natural_change": 8730,
+          "entries": 1008689,
+          "exits": 818024,
+          "migration_change": 190665,
+          "net_increase_by_nationality": -4932
+        },
+        {
+          "year": 2023,
+          "population": 3158483,
+          "net_change": 242217,
+          "rate_per_mille": 83.06,
+          "live_births": 18799,
+          "deaths": 8836,
+          "natural_change": 9963,
+          "entries": 2336993,
+          "exits": 2096788,
+          "migration_change": 240205,
+          "net_increase_by_nationality": -7951
+        },
+        {
+          "year": 2024,
+          "population": 3506158,
+          "net_change": 347675,
+          "rate_per_mille": 110.08,
+          "live_births": 21900,
+          "deaths": 8871,
+          "natural_change": 13029,
+          "entries": 3231871,
+          "exits": 2889687,
+          "migration_change": 342184,
+          "net_increase_by_nationality": -7538
+        }
+      ],
+      "monthly": [
+        {
+          "year": 2023,
+          "month": 6,
+          "population": 3063811,
+          "net_change": 11652,
+          "rate_per_mille": 3.8,
+          "live_births": 1604,
+          "deaths": 645,
+          "natural_change": 959,
+          "entries": 174715,
+          "exits": 163327,
+          "migration_change": 11388,
+          "net_increase_by_nationality": -695
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "population": 3075463,
+          "net_change": -46258,
+          "rate_per_mille": -15.04,
+          "live_births": 1586,
+          "deaths": 721,
+          "natural_change": 865,
+          "entries": 195031,
+          "exits": 241461,
+          "migration_change": -46430,
+          "net_increase_by_nationality": -693
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "population": 3029205,
+          "net_change": 48358,
+          "rate_per_mille": 15.96,
+          "live_births": 1771,
+          "deaths": 764,
+          "natural_change": 1007,
+          "entries": 332875,
+          "exits": 284721,
+          "migration_change": 48154,
+          "net_increase_by_nationality": -803
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "population": 3077563,
+          "net_change": 80920,
+          "rate_per_mille": 26.29,
+          "live_births": 1738,
+          "deaths": 750,
+          "natural_change": 988,
+          "entries": 277309,
+          "exits": 198029,
+          "migration_change": 79280,
+          "net_increase_by_nationality": 652
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "population": 3158483,
+          "net_change": 66186,
+          "rate_per_mille": 20.95,
+          "live_births": 1857,
+          "deaths": 735,
+          "natural_change": 1122,
+          "entries": 238498,
+          "exits": 172666,
+          "migration_change": 65832,
+          "net_increase_by_nationality": -768
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "population": 3224669,
+          "net_change": 27768,
+          "rate_per_mille": 8.61,
+          "live_births": 1802,
+          "deaths": 695,
+          "natural_change": 1107,
+          "entries": 199550,
+          "exits": 172181,
+          "migration_change": 27369,
+          "net_increase_by_nationality": -708
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "population": 3252437,
+          "net_change": -161028,
+          "rate_per_mille": -49.51,
+          "live_births": 1883,
+          "deaths": 837,
+          "natural_change": 1046,
+          "entries": 174824,
+          "exits": 336278,
+          "migration_change": -161454,
+          "net_increase_by_nationality": -620
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "population": 3091409,
+          "net_change": 129188,
+          "rate_per_mille": 41.79,
+          "live_births": 1650,
+          "deaths": 805,
+          "natural_change": 845,
+          "entries": 346789,
+          "exits": 218056,
+          "migration_change": 128733,
+          "net_increase_by_nationality": -390
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "population": 3220597,
+          "net_change": -10311,
+          "rate_per_mille": -3.2,
+          "live_births": 1656,
+          "deaths": 798,
+          "natural_change": 858,
+          "entries": 248484,
+          "exits": 258852,
+          "migration_change": -10368,
+          "net_increase_by_nationality": -801
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "population": 3210286,
+          "net_change": 69735,
+          "rate_per_mille": 21.72,
+          "live_births": 1692,
+          "deaths": 795,
+          "natural_change": 897,
+          "entries": 309746,
+          "exits": 240118,
+          "migration_change": 69628,
+          "net_increase_by_nationality": -790
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "population": 3280021,
+          "net_change": 29507,
+          "rate_per_mille": 9.0,
+          "live_births": 1729,
+          "deaths": 691,
+          "natural_change": 1038,
+          "entries": 279013,
+          "exits": 250308,
+          "migration_change": 28705,
+          "net_increase_by_nationality": -236
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "population": 3309528,
+          "net_change": 94227,
+          "rate_per_mille": 28.47,
+          "live_births": 1834,
+          "deaths": 687,
+          "natural_change": 1147,
+          "entries": 286935,
+          "exits": 193144,
+          "migration_change": 93791,
+          "net_increase_by_nationality": -711
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "population": 3403755,
+          "net_change": 14418,
+          "rate_per_mille": 4.24,
+          "live_births": 1664,
+          "deaths": 704,
+          "natural_change": 960,
+          "entries": 212428,
+          "exits": 198425,
+          "migration_change": 14003,
+          "net_increase_by_nationality": -545
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "population": 3418173,
+          "net_change": -48656,
+          "rate_per_mille": -14.23,
+          "live_births": 1979,
+          "deaths": 714,
+          "natural_change": 1265,
+          "entries": 227845,
+          "exits": 276693,
+          "migration_change": -48848,
+          "net_increase_by_nationality": -1073
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "population": 3369517,
+          "net_change": 37092,
+          "rate_per_mille": 11.01,
+          "live_births": 2067,
+          "deaths": 708,
+          "natural_change": 1359,
+          "entries": 372150,
+          "exits": 335474,
+          "migration_change": 36676,
+          "net_increase_by_nationality": -943
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "population": 3406609,
+          "net_change": 99549,
+          "rate_per_mille": 29.22,
+          "live_births": 2087,
+          "deaths": 702,
+          "natural_change": 1385,
+          "entries": 335609,
+          "exits": 237492,
+          "migration_change": 98117,
+          "net_increase_by_nationality": 47
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "population": 3506158,
+          "net_change": 50602,
+          "rate_per_mille": 14.43,
+          "live_births": 2210,
+          "deaths": 742,
+          "natural_change": 1468,
+          "entries": 263505,
+          "exits": 213526,
+          "migration_change": 49979,
+          "net_increase_by_nationality": -845
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "population": 3556760,
+          "net_change": 32710,
+          "rate_per_mille": 9.2,
+          "live_births": 2012,
+          "deaths": 713,
+          "natural_change": 1299,
+          "entries": 229464,
+          "exits": 197249,
+          "migration_change": 32215,
+          "net_increase_by_nationality": -804
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "population": 3589470,
+          "net_change": -187216,
+          "rate_per_mille": -52.16,
+          "live_births": 2284,
+          "deaths": 890,
+          "natural_change": 1394,
+          "entries": 204545,
+          "exits": 392248,
+          "migration_change": -187703,
+          "net_increase_by_nationality": -907
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "population": 3402254,
+          "net_change": 72316,
+          "rate_per_mille": 21.26,
+          "live_births": 1834,
+          "deaths": 937,
+          "natural_change": 897,
+          "entries": 383286,
+          "exits": 311337,
+          "migration_change": 71949,
+          "net_increase_by_nationality": -530
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "population": 3474570,
+          "net_change": 90063,
+          "rate_per_mille": 25.92,
+          "live_births": 1691,
+          "deaths": 776,
+          "natural_change": 915,
+          "entries": 307140,
+          "exits": 217383,
+          "migration_change": 89757,
+          "net_increase_by_nationality": -609
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "population": 3564633,
+          "net_change": 51302,
+          "rate_per_mille": 14.39,
+          "live_births": 1803,
+          "deaths": 830,
+          "natural_change": 973,
+          "entries": 354718,
+          "exits": 303293,
+          "migration_change": 51425,
+          "net_increase_by_nationality": -1096
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "population": 3615935,
+          "net_change": 33463,
+          "rate_per_mille": 9.25,
+          "live_births": 1816,
+          "deaths": 797,
+          "natural_change": 1019,
+          "entries": 326794,
+          "exits": 293743,
+          "migration_change": 33051,
+          "net_increase_by_nationality": -607
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "population": 3649398,
+          "net_change": 85668,
+          "rate_per_mille": 23.47,
+          "live_births": 1853,
+          "deaths": 790,
+          "natural_change": 1063,
+          "entries": 334629,
+          "exits": 249283,
+          "migration_change": 85346,
+          "net_increase_by_nationality": -741
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "population": 3735066,
+          "net_change": null,
+          "rate_per_mille": null,
+          "live_births": null,
+          "deaths": null,
+          "natural_change": null,
+          "entries": null,
+          "exits": null,
+          "migration_change": null,
+          "net_increase_by_nationality": null
+        }
+      ]
+    }
+  },
+  "monthly_total_population_table": {
+    "unit": "thousand_persons",
+    "rows": [
+      {
+        "year": 2024,
+        "month": 11,
+        "total_population_thousand": 123784,
+        "yoy_percent": -0.45,
+        "provisional": false
+      },
+      {
+        "year": 2024,
+        "month": 12,
+        "total_population_thousand": 123744,
+        "yoy_percent": -0.45,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 1,
+        "total_population_thousand": 123552,
+        "yoy_percent": -0.48,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 2,
+        "total_population_thousand": 123441,
+        "yoy_percent": -0.53,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 3,
+        "total_population_thousand": 123420,
+        "yoy_percent": -0.47,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 4,
+        "total_population_thousand": 123397,
+        "yoy_percent": -0.49,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 5,
+        "total_population_thousand": 123342,
+        "yoy_percent": -0.48,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 6,
+        "total_population_thousand": 123371,
+        "yoy_percent": -0.49,
+        "provisional": false
+      },
+      {
+        "year": 2025,
+        "month": 7,
+        "total_population_thousand": 123300,
+        "yoy_percent": -0.55,
+        "provisional": true
+      },
+      {
+        "year": 2025,
+        "month": 8,
+        "total_population_thousand": 123300,
+        "yoy_percent": -0.48,
+        "provisional": true
+      },
+      {
+        "year": 2025,
+        "month": 9,
+        "total_population_thousand": 123170,
+        "yoy_percent": -0.49,
+        "provisional": true
+      },
+      {
+        "year": 2025,
+        "month": 10,
+        "total_population_thousand": 123210,
+        "yoy_percent": -0.48,
+        "provisional": true
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "total_population_thousand": 123190,
+        "yoy_percent": -0.48,
+        "provisional": true
+      }
+    ]
+  },
+  "validation": {
+    "checks": [
+      {
+        "name": "確定値(2025-06-01)の総人口=日本人+外国人",
+        "lhs_total_thousand": 123371,
+        "rhs_japanese_plus_foreign_thousand": 123371,
+        "ok": true
+      },
+      {
+        "name": "年齢5歳階級別(確定値)での 総人口(千人) と 日本人+外国人(千人) の差分（四捨五入起因）",
+        "nonzero_differences": [
+          {
+            "age_group": "0-4",
+            "diff_thousand": -1,
+            "total_thousand": 3839,
+            "japanese_thousand": 3741,
+            "foreign_thousand": 99
+          },
+          {
+            "age_group": "5-9",
+            "diff_thousand": -1,
+            "total_thousand": 4605,
+            "japanese_thousand": 4512,
+            "foreign_thousand": 94
+          },
+          {
+            "age_group": "40-44",
+            "diff_thousand": 1,
+            "total_thousand": 7530,
+            "japanese_thousand": 7257,
+            "foreign_thousand": 272
+          },
+          {
+            "age_group": "65-69",
+            "diff_thousand": 1,
+            "total_thousand": 7198,
+            "japanese_thousand": 7119,
+            "foreign_thousand": 78
+          },
+          {
+            "age_group": "85-89",
+            "diff_thousand": -1,
+            "total_thousand": 3978,
+            "japanese_thousand": 3964,
+            "foreign_thousand": 15
+          },
+          {
+            "age_group": "90-94",
+            "diff_thousand": -1,
+            "total_thousand": 2133,
+            "japanese_thousand": 2128,
+            "foreign_thousand": 6
+          }
+        ],
+        "ok": true
+      },
+      {
+        "name": "再掲(確定値)の Under15+15-64+65+ と 総人口(千人) の比較（四捨五入起因）",
+        "sum_thousand": 123370,
+        "total_thousand": 123371,
+        "diff_thousand": -1,
+        "ok": false
+      },
+      {
+        "name": "割合(確定値・総人口)の Under15+15-64+65+ の合計（四捨五入）",
+        "sum_percent": 99.9,
+        "expected_percent": 100.0,
+        "ok": false
+      }
+    ]
+  }
+}

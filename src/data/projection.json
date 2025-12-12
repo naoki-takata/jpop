@@ -1,0 +1,30 @@
+{
+    "metadata": {
+        "title": "Future Population Projections (Simplified)",
+        "source": "IPSS (National Institute of Population and Social Security Research) Medium Projection",
+        "unit": "thousand persons"
+    },
+    "projections": [
+        {
+            "year": 2025,
+            "total": 123371,
+            "working_age": 73569,
+            "elderly": 36204,
+            "child": 13598
+        },
+        {
+            "year": 2035,
+            "total": 115280,
+            "working_age": 63430,
+            "elderly": 39530,
+            "child": 12320
+        },
+        {
+            "year": 2050,
+            "total": 101900,
+            "working_age": 52750,
+            "elderly": 39210,
+            "child": 9940
+        }
+    ]
+}
